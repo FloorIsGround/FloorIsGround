@@ -39,11 +39,11 @@
 
 | Metric | Value |
 |---|---|
-| Total samples collected | 49,671,675 |
+| Total samples collected | 49,747,936 |
 | Pipeline running since | November 2025 |
-| Days up | 377.65 |
-| Avg samples / day | 131,528 |
-| Last recorded sample | 2026-12-07 10:42 UTC |
+| Days up | 378.21 |
+| Avg samples / day | 131,535 |
+| Last recorded sample | 2026-12-08 00:09 UTC |
 
 Days up represents the span between the first and latest stored samples, not measured uninterrupted uptime. The average uses that exact elapsed span.
 
