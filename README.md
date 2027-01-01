@@ -45,9 +45,9 @@ Running on a self-hosted Proxmox cluster (Ubuntu/Debian/Mint, Caddy L4, PostgreS
 
 | Telemetry Metric | Value |
 |---|---|
-| Total time-series samples ingested | **53,793,448** |
-| Active collection span | **402.35 days** (since November 2025) |
-| Average ingestion rate | **133,699 samples / day** |
-| Last recorded sample | `2027-01-01 03:23 UTC` |
+| Total time-series samples ingested | **53,854,723** |
+| Active collection span | **402.70 days** (since November 2025) |
+| Average ingestion rate | **133,733 samples / day** |
+| Last recorded sample | `2027-01-01 11:57 UTC` |
 
 <sub>Stats are queried from TimescaleDB and published hourly via a self-hosted GitHub Actions runner through the Contents API.</sub>
